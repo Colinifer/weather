@@ -151,7 +151,9 @@ for (i in 1:nrow(stations_df)) {
                              aes(y = value, label = label), min.segment.length = 0, size = 3,
                              direction = "y", hjust = 1, nudge_x = -5)
 
-  # Save
+  # Save both the annual archive and the yearless latest image
   ggsave(glue::glue("graphs/DailyHighTemp_{station_id}_{filter_year}.png"), 
+         plot = max.graph2, width = 8, height = 4)
+  ggsave(glue::glue("graphs/DailyHighTemp_{station_id}.png"), 
          plot = max.graph2, width = 8, height = 4)
 }

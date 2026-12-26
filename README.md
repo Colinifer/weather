@@ -10,8 +10,41 @@ This repo may be useful in three ways.
 
 Full disclosure: I'm a novice Github Actions user. This repo reflects my best understanding of Github Actions, and I plan to update it as my skills improve.
 
-![Daily High Temperature in Philadelphia](graphs/DailyHighTemp_USW00013739_2026.png)
-![Cumulative Annual Precipitation in Philadelphia](graphs/AnnualCumulativePrecipitation_USW00013739_2026.png)
+### Philadelphia Int'l Airport (`USW00013739`)
+
+![Daily High Temperature in Philadelphia](graphs/DailyHighTemp_USW00013739.png)
+![Cumulative Annual Precipitation in Philadelphia](graphs/AnnualCumulativePrecipitation_USW00013739.png)
+![Monthly Precipitation Totals in Philadelphia](graphs/MonthlyPrecipitationTotals_USW00013739.png)
+
+### Baltimore-Washington Int'l Airport (`USW00093721`)
+
+![Daily High Temperature at Baltimore-Washington Int'l Airport](graphs/DailyHighTemp_USW00093721.png)
+![Cumulative Annual Precipitation at Baltimore-Washington Int'l Airport](graphs/AnnualCumulativePrecipitation_USW00093721.png)
+![Monthly Precipitation Totals at Baltimore-Washington Int'l Airport](graphs/MonthlyPrecipitationTotals_USW00093721.png)
+
+### Hyannis Barnstable Muni Airport (`USW00094720`)
+
+![Daily High Temperature at Hyannis Barnstable Muni Airport](graphs/DailyHighTemp_USW00094720.png)
+![Cumulative Annual Precipitation at Hyannis Barnstable Muni Airport](graphs/AnnualCumulativePrecipitation_USW00094720.png)
+![Monthly Precipitation Totals at Hyannis Barnstable Muni Airport](graphs/MonthlyPrecipitationTotals_USW00094720.png)
+
+### West Palm Beach Int'l Airport (`USW00012844`)
+
+![Daily High Temperature at West Palm Beach Int'l Airport](graphs/DailyHighTemp_USW00012844.png)
+![Cumulative Annual Precipitation at West Palm Beach Int'l Airport](graphs/AnnualCumulativePrecipitation_USW00012844.png)
+![Monthly Precipitation Totals at West Palm Beach Int'l Airport](graphs/MonthlyPrecipitationTotals_USW00012844.png)
+
+### Ft. Lauderdale Int'l Airport (`USW00012849`)
+
+![Daily High Temperature at Ft. Lauderdale Int'l Airport](graphs/DailyHighTemp_USW00012849.png)
+![Cumulative Annual Precipitation at Ft. Lauderdale Int'l Airport](graphs/AnnualCumulativePrecipitation_USW00012849.png)
+![Monthly Precipitation Totals at Ft. Lauderdale Int'l Airport](graphs/MonthlyPrecipitationTotals_USW00012849.png)
+
+### Danbury Muni Airport (`USW00054734`)
+
+![Daily High Temperature at Danbury Muni Airport](graphs/DailyHighTemp_USW00054734.png)
+![Cumulative Annual Precipitation at Danbury Muni Airport](graphs/AnnualCumulativePrecipitation_USW00054734.png)
+![Monthly Precipitation Totals at Danbury Muni Airport](graphs/MonthlyPrecipitationTotals_USW00054734.png)
 
 ## About this data
 

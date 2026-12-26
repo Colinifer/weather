@@ -101,7 +101,9 @@ for (i in 1:nrow(stations_df)) {
           panel.grid = element_blank(), plot.title.position = "plot",
           plot.title = element_text(face = "bold", size = 16), axis.ticks = element_blank())
 
-  # Save the graph
+  # Save both the annual archive and the yearless latest image
   ggsave(glue::glue('graphs/AnnualCumulativePrecipitation_{station_id}_{filter_year}.png'), 
+         plot = cum.precip.graph, width = 8, height = 4)
+  ggsave(glue::glue('graphs/AnnualCumulativePrecipitation_{station_id}.png'), 
          plot = cum.precip.graph, width = 8, height = 4)
 }

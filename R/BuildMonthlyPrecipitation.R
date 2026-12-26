@@ -99,7 +99,9 @@ for (i in 1:nrow(stations_df)) {
     # Thinner legend keys (lwd = 4) to make it look "tiny bit smaller"
     guides(color = guide_legend(override.aes = list(lwd = 4)))
 
-  # Save the graph
+  # Save both the annual archive and the yearless latest image
   ggsave(glue::glue('graphs/MonthlyPrecipitationTotals_{station_id}_{filter_year}.png'), 
+         plot = monthly.plot, width = 8, height = 4)
+  ggsave(glue::glue('graphs/MonthlyPrecipitationTotals_{station_id}.png'), 
          plot = monthly.plot, width = 8, height = 4)
 }
